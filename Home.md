@@ -1,4 +1,4 @@
-# The F256Jr (65C02) Micro Computer from Foenix Retro Systems
+### The F256Jr (65C02) from Foenix Retro Systems
 
 _Note there is also a 6809 variant of this computer._
 
